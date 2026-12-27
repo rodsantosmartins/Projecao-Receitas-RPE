@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Para citar este painel, usar os dados abaixo."
+type: software
+title: "Projeção de Receitas: royalties e participação especial do Estado do Rio de Janeiro até 2057"
+abstract: "Painel com a projeção de royalties e participação especial do Estado do Rio de Janeiro de 2027 a 2057. Permite simular Brent, câmbio e produção, escolher a versão do modelo e ver a receita recorrente de 2027 e as destinações mensais de 2027 a 2030."
+authors:
+  - family-names: Martins
+    given-names: Rodrigo
+  - family-names: Toledo
+    given-names: Sarah
+version: "31"
+license: CC-BY-4.0
+url: "https://rodsantosmartins.github.io/Projecao-Receitas-RPE/"
+repository-code: "https://github.com/rodsantosmartins/Projecao-Receitas-RPE"
+date-released: "2026-12-26"
+keywords:
+  - royalties
+  - participação especial
+  - projeção de receita
+  - petróleo
+  - Estado do Rio de Janeiro
