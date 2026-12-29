@@ -5,7 +5,7 @@
 Painel com a projeção de royalties e participação especial (PE) do Estado do Rio de Janeiro de 2027 a 2057:
 
 - **Projeção**: receita por ano, com variação de Brent, câmbio e produção e escolha da versão do modelo (original ou alternativa).
-- **Receita recorrente**: parte da receita de 2027 que se mantém mesmo com o barril em preço baixo.
+- **Receita recorrente**: parte da receita de 2027 a 2057 que se mantém mesmo com o barril em preço baixo, calculada até 2031 e com parcela fixa depois.
 - **Produção**: guia de acesso restrito, com senha. Os dados vão cifrados na página.
 - **Destinações**: divisão mensal da receita de 2027 a 2030.
 - **Tabela** e **Premissas**.
