@@ -7,7 +7,7 @@ Painel com a projeção de royalties e participação especial (PE) do Estado do
 - **Projeção**: receita por ano, realizada desde 2010 e projetada até 2057, com variação de Brent, câmbio e produção e escolha da versão do modelo (original ou alternativa).
 - **Receita recorrente**: parte da receita de 2027 a 2057 que se mantém mesmo com o barril em preço baixo, calculada até 2031 e com parcela fixa depois.
 - **Produção**: guia de acesso restrito, com senha. Os dados vão cifrados na página.
-- **Destinações**: divisão mensal da receita de 2027 a 2030.
+- **Destinações**: caminho da receita bruta ao Rioprevidência, receita por mês e divisão mensal de 2027 a 2030, com exportação em Excel.
 - **Premissas**: Brent realizado e projetado, câmbio e receita de 2027 para cada par de Brent e câmbio.
 - **Metodologia**: texto dos dois modelos, que acompanha a versão e o cenário escolhidos, com nota metodológica e relatório gerencial em PDF.
 
@@ -33,7 +33,7 @@ ANP (PAP 2026, BAR 2024, previsão de produção 2025 a 2029 e relatórios trime
 
 ## Como citar
 
-MARTINS, Rodrigo; TOLEDO, Sarah. *Projeção de Receitas*: royalties e participação especial do Estado do Rio de Janeiro até 2057. Versão 52. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Projecao-Receitas-RPE/. Acesso em: dd mmm. aaaa.
+MARTINS, Rodrigo; TOLEDO, Sarah. *Projeção de Receitas*: royalties e participação especial do Estado do Rio de Janeiro até 2057. Versão 53. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Projecao-Receitas-RPE/. Acesso em: dd mmm. aaaa.
 
 ## Licença
 
