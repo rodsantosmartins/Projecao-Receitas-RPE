@@ -33,7 +33,7 @@ ANP (PAP 2026, BAR 2024, previsão de produção 2025 a 2029 e relatórios trime
 
 ## Como citar
 
-MARTINS, Rodrigo; TOLEDO, Sarah. *Projeção de Receitas*: royalties e participação especial do Estado do Rio de Janeiro até 2057. Versão 44. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Projecao-Receitas-RPE/. Acesso em: dd mmm. aaaa.
+MARTINS, Rodrigo; TOLEDO, Sarah. *Projeção de Receitas*: royalties e participação especial do Estado do Rio de Janeiro até 2057. Versão 45. Rio de Janeiro, 2026. Disponível em: https://rodsantosmartins.github.io/Projecao-Receitas-RPE/. Acesso em: dd mmm. aaaa.
 
 ## Licença
 
